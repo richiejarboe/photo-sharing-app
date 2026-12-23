@@ -1,0 +1,5 @@
+.topbar-appBar {
+  height: 64px; /* Added 'px' and adjusted slightly for MUI standard */
+  display: flex;
+  justify-content: center;
+}
